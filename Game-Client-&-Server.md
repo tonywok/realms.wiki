@@ -1,0 +1,1 @@
+At the moment, there is only a super minimal [game server and client](https://github.com/tonywok/realms-world)
