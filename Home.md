@@ -1,5 +1,3 @@
-# Overview
-
 ## Game
 
 A Game represents a match between two players. Games are made up of turns in which players alternate making decisions and playing cards from a defined card pool.
